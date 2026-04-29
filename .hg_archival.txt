@@ -1,0 +1,6 @@
+repo: 3959d33612ccaadc0d4d707227fbed09ac35e5fe
+node: 5974e02f23ceb02c8f57a6610e95edb1300e5706
+branch: Orthanc-1.12.11
+latesttag: toa2020012703
+latesttagdistance: 2367
+changessincelatesttag: 2984
